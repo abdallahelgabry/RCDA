@@ -1,0 +1,30 @@
+[
+  {
+    "id": "PROC-001",
+    "category": "Payment Terms",
+    "rule_text": "All vendor payment terms must not exceed 30 days from the date of invoice. Agreements extending beyond 30 days require explicit VP of Finance approval.",
+    "severity": "HIGH",
+    "check_type": "DETERMINISTIC"
+  },
+  {
+    "id": "PROC-002",
+    "category": "Liability & Indemnity",
+    "rule_text": "The vendor must indemnify the company against any third-party claims related to intellectual property infringement. Limitation of liability must not be less than the total contract value.",
+    "severity": "CRITICAL",
+    "check_type": "PROBABILISTIC"
+  },
+  {
+    "id": "PROC-003",
+    "category": "Data Privacy",
+    "rule_text": "Any vendor processing Personally Identifiable Information (PII) must comply with standard GDPR policies, including a 72-hour breach notification clause and explicit data deletion procedures upon contract termination.",
+    "severity": "CRITICAL",
+    "check_type": "PROBABILISTIC"
+  },
+  {
+    "id": "PROC-004",
+    "category": "Auto-Renewal",
+    "rule_text": "Contracts must not contain automatic renewal clauses without a prior 60-day written notice requirement.",
+    "severity": "MEDIUM",
+    "check_type": "PROBABILISTIC"
+  }
+]

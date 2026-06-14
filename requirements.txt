@@ -1,0 +1,8 @@
+streamlit==1.32.0
+langchain-community==0.0.28
+langchain-core==0.1.33
+python-dotenv==1.0.1
+pypdf==4.1.0
+chromadb==0.4.24
+sentence-transformers==2.5.1
+cohere==4.56
